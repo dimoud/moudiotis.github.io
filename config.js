@@ -531,6 +531,11 @@ window.SITE_CONFIG = {
     // ── GOOGLE REVIEWS ────────────────────────────────────────────────────
     reviews: [
         {
+            name: 'Βασίλης Ζύγουρας',
+            textEl: 'Ο ΔΗΜΗΤΡΗΣ ΜΟΥΔΙΩΤΗΣ είναι εξαιρετικός επαγγελματίας με σοβαρή επιστημονική υποδομή. Χειρίζεται τις υποθέσεις με οργανωμένο σχέδιο ταχύτητα πληρότητα και αποτελεσματικότητα. Είναι ευγενικός ειλικρινής, φιλικός σου εμπνέει εμπιστοσύνη και βεβαιότητα για την καλύτερη έκβαση της υπόθεσής σου. Του ανέθεσα την έκδοση άδειας κυκλοφορίας και πινακίδας ΜΠΑΓΚΑΖΙΕΡΑΣ, ΔΙΑΔΙΚΑΣΙΑ πολύπλοκη με βάση τον νέο νόμο και τις εμπλεκόμενες συναφείς παλιές ρυθμίσεις. Αντιμετώπισε το θέμα με πληρότητα σαφήνεια στην συνεννόηση και πολύ άμεσες ενέργειες, αυτοψία δημιουργία τεχνικής έκθεσης μελέτη και υποβολή φακέλου στην ΥΠΗΡΕΣΙΑ ΣΥΓΚΟΙΝΩΝΙΩΝ όλα αυτά σε δύο ΜΟΝΟ ημέρες. Σπάνια περίπτωση επαγγελματία αυτού του κλάδου. ΤΟΝ ΣΥΝΙΣΤΩ ΑΝΕΠΙΦΥΛΑΚΤΑ θα κάνετε τη δουλειά σας χωρίς άγχος και κόπο. Τιμές χαμηλές για τέτοιο επίπεδο γνώσεων και ποιοτικής εξυπηρέτησης.',
+            textEn: 'DIMITRIS MOUDIOTIS is an exceptional professional with a solid scientific background. He handles cases with an organised plan, speed, thoroughness and effectiveness. He is courteous, honest and friendly, and he inspires trust and confidence in the best outcome for your case. I entrusted him with the circulation licence and plate for a LUGGAGE TRAILER, a complex PROCEDURE under the new law and the related older provisions involved. He handled it thoroughly, communicated clearly and acted immediately: inspection, technical report, study and submission of the file to the TRANSPORT DEPARTMENT, all in just TWO days. A rare kind of professional in this field. I RECOMMEND HIM WITHOUT RESERVATION: you will get your job done without stress or effort. Low prices for this level of knowledge and quality of service.',
+        },
+        {
             name: 'Ioanna Peraki',
             textEl: 'Άμεση εξυπηρέτηση, ευγένεια και επαγγελματισμός! Ήταν απόλυτα κατατοπιστικοί σχετικά με τη διαδικασία και τα βήματα που έπρεπε να ακολουθήσω.',
             textEn: 'Prompt service, courtesy and professionalism! They explained the process and the steps I needed to follow in full detail.',
