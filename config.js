@@ -531,6 +531,11 @@ window.SITE_CONFIG = {
     // ── GOOGLE REVIEWS ────────────────────────────────────────────────────
     reviews: [
         {
+            name: 'Georgios Sifakis',
+            textEl: 'Άψογοι επαγγελματίες, ταχύτατη εξυπηρέτηση. Προτείνω ανεπιφύλακτα!',
+            textEn: 'Impeccable professionals, very fast service. I recommend them without reservation!',
+        },
+        {
             name: 'Pink Sugar',
             textEl: 'Ένα μεγάλο ευχαριστώ στον κ. Μουδιώτη για τον επαγγελματισμό, την επιμονή και την ευγένεια του! Με μεγάλη προσπάθεια και υπομονή κατάφερε το ακατόρθωτο. Ένας εξαιρετικός επαγγελματίας που δεν μένει στα λόγια, αλλά βρίσκει λύσεις και στέκεται δίπλα στον πελάτη μέχρι τέλους. Τον συστήνω ανεπιφύλακτα!! Πέντε αστέρια είναι πραγματικά λίγα!',
             textEn: 'A big thank you to Mr. Moudiotis for his professionalism, persistence and courtesy! With great effort and patience he achieved the impossible. An exceptional professional who does not stop at words but finds solutions and stands by the client to the very end. I recommend him without reservation!! Five stars are truly not enough!',
