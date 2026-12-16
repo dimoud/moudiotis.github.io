@@ -531,6 +531,11 @@ window.SITE_CONFIG = {
     // ── GOOGLE REVIEWS ────────────────────────────────────────────────────
     reviews: [
         {
+            name: 'Glyk eRIA',
+            textEl: 'Συστήνω ανεπιφύλακτα για την διάθεση χρόνου, την άμεση ανταπόκριση, τις αξιόπιστες και έγκυρες απαντήσεις σε ερωτήσεις μου, για όλη τη δυσεύρετη γνώση που προσέφερε, την καθοδήγηση και βοήθεια!',
+            textEn: 'Exceptional professional whom I recommend without any hesitation. They afforded their time and knowledge to assist me with matters that are difficult to tackle, due to limited information online, and the Greek legal obscurity. Moudiotis’s provision of reliable and decisive knowledge was fundamental.',
+        },
+        {
             name: 'Georgios Sifakis',
             textEl: 'Άψογοι επαγγελματίες, ταχύτατη εξυπηρέτηση. Προτείνω ανεπιφύλακτα!',
             textEn: 'Impeccable professionals, very fast service. I recommend them without reservation!',
