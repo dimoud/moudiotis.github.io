@@ -1312,6 +1312,7 @@ html.anim-ready .rv-now { animation: none !important; }
 
 /* ===== FOOTER ===== */
 footer {
+    --xsig-color: #fff;
     background: var(--gold);
     padding: 56px 6% 36px;
 }
@@ -1741,7 +1742,6 @@ footer {
     }
     .footer-brand-text { min-width: 0; flex: 1; overflow: hidden; }
     .footer-brand-text .fname { white-space: normal; font-size: 14px; }
-    footer .expertease-credit { padding-top: 32px; }
 
     /* ── Decorative (hide on mobile) ── */
     .scroll-elev { display: none; }
