@@ -157,6 +157,51 @@
         '</g></g>' +
         '</g>';
 
+    /* ── ΣΚΗΝΗ 5 · ΤΡΟΧΟΣΠΙΤΟ: ΚΑΤΗΓΟΡΙΑ Ο1/Ο2 ΚΑΙ ΕΛΞΗ (ΥΑ 2805/2021, άρθρα 2, 5 §2α, 8 §3β) ──
+       Μόνο στη σελίδα τροχόσπιτων (data-scene="4"). Παράδειγμα: μέγιστη μάζα 1.300 kg → Ο2· ΤΜ έλξης αυτοκινήτου 1.500 kg.
+       Κλίμακα: x = 120 + 0,12·kg (750 → 210, 3.500 → 540, 1.500 → 300, 1.300 → 276). */
+    var O = EN ? 'O' : 'Ο';
+    function kg(s) { return EN ? s.replace('.', ',') : s; }
+    var s5 = SC !== 4 ? '' :
+        '<g class="es-scene" data-s="4">' +
+        '<g class="es-ln">' +
+        D('M60 222 L600 222', 0, GR) +
+        D('M150 62 Q150 44 170 44 L430 44 Q458 44 464 72 L476 168 Q478 186 460 186 L170 186 Q150 186 150 168 Z', 0.1) +
+        D('M268 44 L274 34 L318 34 L324 44', 0.4, TH) +
+        D('M186 74 L250 74 L250 110 L186 110 Z', 0.5, TH) + D('M378 74 L452 74 L456 110 L378 110 Z', 0.55, TH) +
+        D('M296 72 L336 72 L336 180 L296 180 Z', 0.6) +
+        D('M152 136 L474 136', 0.7, TH) +
+        D('M150 176 L96 194 L150 194', 0.8) + D('M82 189 L98 189 L98 199 L82 199 Z', 0.9) +
+        D('M118 188 L118 208', 0.95, TH) + C(118, 214, 6, 1.0, 'es-thin') +
+        D('M222 186 Q246 160 270 186', 0.85, TH) + C(246, 198, 22, 0.9) + C(246, 198, 9, 1.0, 'es-thin') +
+        '</g>' +
+        '<text class="es-code es-f" style="--d:1.2s" x="312" y="24">' + t('ΤΡΟΧΟΣΠΙΤΟ · ΚΩΔΙΚΟΣ SE', 'CARAVAN · BODY CODE SE') + '</text>' +
+        /* μπάρα 1: κατηγορία */
+        '<g class="es-gauge es-f" style="--d:1.0s">' +
+        '<text class="es-cap" x="40" y="294">kg</text>' +
+        '<rect class="es-zone" x="120" y="277" width="90" height="26" rx="3"/>' +
+        '<rect class="es-band" x="210" y="277" width="330" height="26" rx="3"/>' +
+        '<path class="es-axis" d="M120 290 L600 290 M120 273 L120 307 M210 273 L210 307 M540 273 L540 307"/>' +
+        '<text class="es-cap es-tk" x="165" y="268">' + O + '1</text><text class="es-cap es-tk" x="375" y="268">' + O + '2</text>' +
+        '<text class="es-cap es-cap--s es-tk" x="120" y="322">0</text><text class="es-cap es-cap--s es-tk" x="210" y="322">750</text>' +
+        '<text class="es-cap es-cap--s es-tk" x="540" y="322">' + kg('3.500') + '</text></g>' +
+        '<g class="es-needle" style="--d:1.5s;--dx:156px"><path d="M120 266 L120 304 M113 259 L127 259 L120 268 Z"/></g>' +
+        '<text class="es-t es-f" style="--d:3.0s" x="300" y="252">' + kg('1.300') + ' kg · ' + O + '2</text>' +
+        /* μπάρα 2: έλξη */
+        '<g class="es-gauge es-f" style="--d:1.4s">' +
+        '<text class="es-cap" x="40" y="384">' + t('ΤΜ', 'TM') + '</text>' +
+        '<rect class="es-band" x="120" y="367" width="180" height="26" rx="3"/>' +
+        '<path class="es-axis" d="M120 380 L600 380 M120 363 L120 397 M300 360 L300 400"/>' +
+        '<text class="es-cap es-cap--s es-tk" x="300" y="414">' + t('ΤΜ έλξης', 'towing TM') + ' ' + kg('1.500') + '</text></g>' +
+        '<g class="es-needle" style="--d:1.9s;--dx:156px"><path d="M120 356 L120 394 M113 349 L127 349 L120 358 Z"/></g>' +
+        '<text class="es-t es-f" style="--d:3.4s" x="276" y="342">' + kg('1.300') + ' ≤ ' + kg('1.500') + ' ✓</text>' +
+        '<g class="es-stamp"><g class="es-stamp-in">' +
+        '<circle cx="548" cy="112" r="58"/><circle cx="548" cy="112" r="49" stroke-dasharray="3 4"/>' +
+        '<text class="es-stamp-t" x="548" y="112">' + O + '2 · SE</text>' +
+        '<text class="es-stamp-s" x="548" y="132">' + t('ΑΔΕΙΑ', 'LICENCE') + '</text>' +
+        '</g></g>' +
+        '</g>';
+
     /* ── Υπολογισμοί ανά σκηνή (γράφονται γραμμή-γραμμή) ── */
     var CALC = [
         { h: t('ΑΝΑΛΥΣΗ ΑΝΤΟΧΗΣ ΠΛΑΙΣΙΟΥ', 'CHASSIS STRENGTH ANALYSIS'), l: [
@@ -186,7 +231,14 @@
             ['ΔV = (' + (EN ? '1,968 − 1,598) / 1,598' : '1.968 − 1.598) / 1.598'), '+' + n('23.2') + ' %'],
             ['ΔP = (103 − 85) / 85', '+' + n('21.2') + ' %'],
             [t('Όριο ΥΑ 12140/737/2009, παρ. 2.3', 'Limit, MD 12140/737/2009, para. 2.3'), '±25 % ✓'],
-            [t('Νέα άδεια κυκλοφορίας', 'New registration certificate'), (EN ? '1,968' : '1.968') + ' cm³ · 103 kW']] }
+            [t('Νέα άδεια κυκλοφορίας', 'New registration certificate'), (EN ? '1,968' : '1.968') + ' cm³ · 103 kW']] },
+        { h: t('ΤΡΟΧΟΣΠΙΤΟ · ΚΑΤΗΓΟΡΙΑ ΚΑΙ ΕΛΞΗ', 'CARAVAN · CATEGORY AND TOWING'), l: [
+            [t('Μέγιστη μάζα τροχόσπιτου (F.1 · F.2)', 'Caravan maximum mass (F.1 · F.2)'), (EN ? '1,300' : '1.300') + ' kg'],
+            [t('Ο1: έως 750 kg', 'O1: up to 750 kg'), '✗'],
+            [t('Ο2: από 750 έως 3.500 kg', 'O2: 750 to 3,500 kg'), '✓'],
+            [t('Κωδικός αμαξώματος', 'Body code'), 'SE · ' + t('τροχόσπιτο', 'caravan')],
+            [t('ΤΜ έλξης αυτοκινήτου (Ο.1) ≥ μάζα (F.2)', 'Car towing TM (O.1) ≥ mass (F.2)'), (EN ? '1,500 ≥ 1,300' : '1.500 ≥ 1.300') + ' ✓'],
+            [t('Άδεια και πινακίδες', 'Registration and plates'), t('Ο2 ✓', 'O2 ✓')]] }
     ];
     var TABS = [t('Υπολογισμοί αντοχής', 'Strength calculations'), t('ΕΧΕΣ · Μετατροπές', 'Special vehicles · Conversions'), t('Έγκριση τύπου', 'Type approval')];
     var TABS_S = [t('Αντοχή', 'Strength'), t('ΕΧΕΣ', 'Special'), t('Έγκριση', 'Approval')];
@@ -197,7 +249,7 @@
         (SC >= 0 ? '' : '<div class="es-tabs">' + ORD.map(function (i, k) { return '<button type="button" class="es-tab" data-i="' + i + '"><b>0' + (k + 1) + '</b><span class="es-tl">' + TABS[i] + '</span><span class="es-ts">' + TABS_S[i] + '</span></button>'; }).join('') + '</div>') +
         '<div class="es-screen">' +
         '<div class="es-bar"><i></i><i></i><i></i><span class="es-bar-t"></span><span class="es-bar-r">' + t('ΜΟΥΔΙΩΤΗΣ · ΤΕΧΝΙΚΟ ΓΡΑΦΕΙΟ', 'MOUDIOTIS · ENGINEERING') + '</span></div>' +
-        '<div class="es-body"><div class="es-stage"><svg viewBox="0 0 640 430" fill="none" role="img" aria-label="' + t('Υπολογισμοί αντοχής, κέντρο βάρους και έγκριση τύπου', 'Strength calculations, centre of gravity and type approval') + '">' + s1 + s2 + s3 + s4 + '</svg></div>' +
+        '<div class="es-body"><div class="es-stage"><svg viewBox="0 0 640 430" fill="none" role="img" aria-label="' + t('Υπολογισμοί αντοχής, κέντρο βάρους και έγκριση τύπου', 'Strength calculations, centre of gravity and type approval') + '">' + s1 + s2 + s3 + s4 + s5 + '</svg></div>' +
         '<div class="es-calc"><div class="es-calc-h"></div><ol class="es-calc-l"></ol></div></div></div>';
     wrap.style.setProperty('--es-dur', DUR + 'ms');
 
@@ -251,7 +303,7 @@
         scenes.forEach(function (s) { s.classList.remove('is-on'); });
         tabEls.forEach(function (b) { b.classList.remove('is-on'); });
         void wrap.offsetWidth;
-        scenes[i].classList.add('is-on');
+        (wrap.querySelector('.es-scene[data-s="' + i + '"]') || scenes[i]).classList.add('is-on');
         var tb = wrap.querySelector('.es-tab[data-i="' + i + '"]'); if (tb) tb.classList.add('is-on');
         probe.style.opacity = 0;
         typeCalc(i);
