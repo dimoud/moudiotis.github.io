@@ -186,6 +186,16 @@ window.SITE_CONFIG = {
             seoKeywords: 'μετασκευή οχήματος, αλλαγή αμαξώματος, αλλαγή κινητήρα, προσθήκη άξονα, υπερκατασκευή, vehicle conversion Greece',
         },
         {
+            icon:        'fa-gear',
+            urlEl:       '/allagi-kinitira/',
+            urlEn:       '/en/allagi-kinitira/',
+            titleEl:     'Αλλαγή Κινητήρα Οχήματος',
+            titleEn:     'Vehicle Engine Replacement',
+            textEl:      'Αντικατάσταση ή διασκευή κινητήρα: <strong class="kw">όριο 25 %</strong>, συναίνεση κατασκευαστή ή μελέτη μηχανικού και νέα άδεια κυκλοφορίας.',
+            textEn:      'Engine replacement or modification: <strong class="kw">the 25 % limit</strong>, manufacturer consent or an engineer’s study, and a new registration certificate.',
+            seoKeywords: 'αλλαγή κινητήρα, αντικατάσταση κινητήρα, διασκευή κινητήρα, αλλαγή κινητήρα άδεια κυκλοφορίας, swap κινητήρα, engine replacement Greece',
+        },
+        {
             icon:        'fa-truck-moving',
             urlEl:       '/topothetisi-geranou/',
             urlEn:       '/en/topothetisi-geranou/',
@@ -365,7 +375,7 @@ window.SITE_CONFIG = {
             titleEn:     'Safety Technician for Businesses',
             textEl:      '<strong class="kw">Τεχνικός ασφαλείας</strong> για επιχειρήσεις: κατηγορία επικινδυνότητας, <strong class="kw">Γραπτή Εκτίμηση Επαγγελματικού Κινδύνου</strong> (ΓΕΕΚ), υποδείξεις και τεκμηρίωση.',
             textEn:      '<strong class="kw">Safety technician</strong> for businesses: hazard category, <strong class="kw">written occupational risk assessment</strong>, recommendations and documentation.',
-            seoKeywords: 'τεχνικός ασφαλείας, υπηρεσίες τεχνικού ασφαλείας, ΓΕΕΚ, γραπτή εκτίμηση επαγγελματικού κινδύνου, κατηγορίες επικινδυνότητας, υγεία και ασφάλεια στην εργασία, safety technician Athens, safety technician Thessaloniki, occupational health and safety Athens',
+            seoKeywords: 'τεχνικός ασφαλείας, υπηρεσίες τεχνικού ασφαλείας, ΓΕΕΚ, γραπτή εκτίμηση επαγγελματικού κινδύνου, κατηγορίες επικινδυνότητας, υγεία και ασφάλεια στην εργασία, safety technician Greece, occupational health and safety Athens',
         },
         {
             hidden:      true,   // κρυφή (όχι οχήματα)
@@ -691,6 +701,7 @@ window.SITE_CONFIG = {
         { el: 'Μεμονωμένη Έγκριση Οχήματος',                      en: 'Individual Vehicle Approval' },
         { el: 'Καταχώρηση ΤΑΟ / Δελτίο Κοινοποίησης',             en: 'TAO Registration / Notification Certificate' },
         { el: 'Μελέτη Μετασκευής / Ειδικής Κατασκευής',           en: 'Conversion / Special Bodywork Study' },
+        { el: 'Αλλαγή Κινητήρα',                                   en: 'Engine Replacement' },
         { el: 'Βεβαίωση Συμμόρφωσης / Τεχνικό Υπόμνημα',          en: 'Compliance Certificate / Technical Memorandum' },
         { el: 'Τοποθέτηση Γερανού σε Όχημα',                    en: 'Vehicle Crane Installation' },
         { el: 'Ταξινόμηση Τροχόσπιτου',                           en: 'Caravan Registration' },

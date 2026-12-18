@@ -120,6 +120,43 @@
         '</g></g>' +
         '</g>';
 
+    /* ── ΣΚΗΝΗ 4 · ΑΛΛΑΓΗ ΚΙΝΗΤΗΡΑ: ΕΛΕΓΧΟΣ ΟΡΙΟΥ ±25 % (ΥΑ 12140/737/2009 παρ. 2.3) ──
+       Μόνο στη σελίδα αλλαγής κινητήρα (data-scene="3"). Παράδειγμα: 1.598 → 1.968 cm³ (+23,2 %), 85 → 103 kW (+21,2 %).
+       Κλίμακα: 6 px ανά 1 %, το 0 % στο x = 360. */
+    function gauge(y, lbl, from, to, pct, d) {
+        var dx = (pct * 6).toFixed(1);
+        return '<g class="es-gauge es-f" style="--d:' + d + 's">' +
+            '<text class="es-cap" x="40" y="' + (y + 4) + '">' + lbl + '</text>' +
+            '<rect class="es-band" x="210" y="' + (y - 13) + '" width="300" height="26" rx="3"/>' +
+            '<path class="es-axis" d="M120 ' + y + ' L600 ' + y + ' M210 ' + (y - 17) + ' L210 ' + (y + 17) + ' M510 ' + (y - 17) + ' L510 ' + (y + 17) + ' M360 ' + (y - 8) + ' L360 ' + (y + 8) + '"/>' +
+            '<text class="es-cap es-cap--s es-tk" x="210" y="' + (y + 32) + '">−25 %</text><text class="es-cap es-cap--s es-tk" x="510" y="' + (y + 32) + '">+25 %</text>' +
+            '<text class="es-cap es-cap--s es-tk" x="360" y="' + (y + 32) + '">' + from + '</text></g>' +
+            '<g class="es-needle" style="--d:' + (d + 0.5).toFixed(1) + 's;--dx:' + dx + 'px"><path d="M360 ' + (y - 20) + ' L360 ' + (y + 14) + ' M353 ' + (y - 27) + ' L367 ' + (y - 27) + ' L360 ' + (y - 18) + ' Z"/></g>' +
+            '<text class="es-t es-f" style="--d:' + (d + 2.0).toFixed(1) + 's" x="' + (360 + pct * 6).toFixed(1) + '" y="' + (y - 32) + '">' + to + ' · +' + n(pct.toFixed(1)) + ' %</text>';
+    }
+    var s4 = SC !== 3 ? '' :
+        '<g class="es-scene" data-s="3">' +
+        '<g class="es-ln">' +
+        D('M90 112 L262 112 L262 196 L90 196 Z', 0) +
+        D('M100 84 L252 84 L252 112 L100 112 Z', 0.2) +
+        D('M110 62 L242 62 L242 84 L110 84 Z', 0.35, TH) +
+        D('M102 196 L250 196 L238 222 L114 222 Z', 0.45, TH) +
+        C(126, 154, 15, 0.55, 'es-thin') + C(160, 154, 15, 0.6, 'es-thin') + C(194, 154, 15, 0.65, 'es-thin') + C(228, 154, 15, 0.7, 'es-thin') +
+        C(292, 186, 18, 0.8) + C(292, 186, 6, 0.9, 'es-thin') + C(306, 106, 12, 0.85) +
+        D('M275 180 L295 104 M309 186 L317 110', 1.0, TH) +
+        D('M252 92 Q284 92 288 70 L318 70', 1.1, TH) +
+        D('M72 104 L72 228 L272 228', 1.2, GH) +
+        '</g>' +
+        '<text class="es-code es-f" style="--d:1.3s" x="176" y="44">' + t('ΑΡΧΙΚΟΣ → ΝΕΟΣ ΚΙΝΗΤΗΡΑΣ', 'ORIGINAL → NEW ENGINE') + '</text>' +
+        gauge(290, 'cm³', EN ? '1,598' : '1.598', EN ? '1,968' : '1.968', 23.2, 0.9) +
+        gauge(384, 'kW', '85', '103', 21.2, 1.2) +
+        '<g class="es-stamp"><g class="es-stamp-in">' +
+        '<circle cx="480" cy="140" r="74"/><circle cx="480" cy="140" r="63" stroke-dasharray="3 4"/>' +
+        '<text class="es-stamp-t" x="480" y="142">' + t('ΕΝΤΟΣ ΟΡΙΟΥ', 'WITHIN LIMIT') + '</text>' +
+        '<text class="es-stamp-s" x="480" y="162">±25 %</text>' +
+        '</g></g>' +
+        '</g>';
+
     /* ── Υπολογισμοί ανά σκηνή (γράφονται γραμμή-γραμμή) ── */
     var CALC = [
         { h: t('ΑΝΑΛΥΣΗ ΑΝΤΟΧΗΣ ΠΛΑΙΣΙΟΥ', 'CHASSIS STRENGTH ANALYSIS'), l: [
@@ -142,7 +179,14 @@
             [t('Τεχνικές απαιτήσεις', 'Technical requirements'), '4 / 4 ✓'],
             [t('Πιστοποιητικό συμμόρφωσης', 'Certificate of conformity'), t('εκδόθηκε', 'issued')],
             [t('Καταχώρηση ΤΑΟ', 'TAO registration'), t('ολοκληρώθηκε', 'completed')],
-            [t('Κατάσταση', 'Status'), t('Εγκρίθηκε ✓', 'Approved ✓')]] }
+            [t('Κατάσταση', 'Status'), t('Εγκρίθηκε ✓', 'Approved ✓')]] },
+        { h: t('ΑΛΛΑΓΗ ΚΙΝΗΤΗΡΑ · ΟΡΙΟ ±25 %', 'ENGINE REPLACEMENT · ±25 % LIMIT'), l: [
+            [t('Αρχικός κινητήρας (πρώτη ταξινόμηση)', 'Original engine (first registration)'), (EN ? '1,598' : '1.598') + ' cm³ · 85 kW'],
+            [t('Νέος κινητήρας', 'New engine'), (EN ? '1,968' : '1.968') + ' cm³ · 103 kW'],
+            ['ΔV = (' + (EN ? '1,968 − 1,598) / 1,598' : '1.968 − 1.598) / 1.598'), '+' + n('23.2') + ' %'],
+            ['ΔP = (103 − 85) / 85', '+' + n('21.2') + ' %'],
+            [t('Όριο ΥΑ 12140/737/2009, παρ. 2.3', 'Limit, MD 12140/737/2009, para. 2.3'), '±25 % ✓'],
+            [t('Νέα άδεια κυκλοφορίας', 'New registration certificate'), (EN ? '1,968' : '1.968') + ' cm³ · 103 kW']] }
     ];
     var TABS = [t('Υπολογισμοί αντοχής', 'Strength calculations'), t('ΕΧΕΣ · Μετατροπές', 'Special vehicles · Conversions'), t('Έγκριση τύπου', 'Type approval')];
     var TABS_S = [t('Αντοχή', 'Strength'), t('ΕΧΕΣ', 'Special'), t('Έγκριση', 'Approval')];
@@ -153,7 +197,7 @@
         (SC >= 0 ? '' : '<div class="es-tabs">' + ORD.map(function (i, k) { return '<button type="button" class="es-tab" data-i="' + i + '"><b>0' + (k + 1) + '</b><span class="es-tl">' + TABS[i] + '</span><span class="es-ts">' + TABS_S[i] + '</span></button>'; }).join('') + '</div>') +
         '<div class="es-screen">' +
         '<div class="es-bar"><i></i><i></i><i></i><span class="es-bar-t"></span><span class="es-bar-r">' + t('ΜΟΥΔΙΩΤΗΣ · ΤΕΧΝΙΚΟ ΓΡΑΦΕΙΟ', 'MOUDIOTIS · ENGINEERING') + '</span></div>' +
-        '<div class="es-body"><div class="es-stage"><svg viewBox="0 0 640 430" fill="none" role="img" aria-label="' + t('Υπολογισμοί αντοχής, κέντρο βάρους και έγκριση τύπου', 'Strength calculations, centre of gravity and type approval') + '">' + s1 + s2 + s3 + '</svg></div>' +
+        '<div class="es-body"><div class="es-stage"><svg viewBox="0 0 640 430" fill="none" role="img" aria-label="' + t('Υπολογισμοί αντοχής, κέντρο βάρους και έγκριση τύπου', 'Strength calculations, centre of gravity and type approval') + '">' + s1 + s2 + s3 + s4 + '</svg></div>' +
         '<div class="es-calc"><div class="es-calc-h"></div><ol class="es-calc-l"></ol></div></div></div>';
     wrap.style.setProperty('--es-dur', DUR + 'ms');
 

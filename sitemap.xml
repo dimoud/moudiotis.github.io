@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://moudiotis.gr/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="el" href="https://moudiotis.gr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moudiotis.gr/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moudiotis.gr/"/>
   </url>
   <url>
     <loc>https://moudiotis.gr/en/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="el" href="https://moudiotis.gr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moudiotis.gr/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moudiotis.gr/"/>
@@ -140,6 +140,20 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://moudiotis.gr/metaskeves-yperkataskeves/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://moudiotis.gr/en/metaskeves-yperkataskeves/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://moudiotis.gr/metaskeves-yperkataskeves/"/>
+  </url>
+  <url>
+    <loc>https://moudiotis.gr/allagi-kinitira/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://moudiotis.gr/allagi-kinitira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moudiotis.gr/en/allagi-kinitira/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moudiotis.gr/allagi-kinitira/"/>
+  </url>
+  <url>
+    <loc>https://moudiotis.gr/en/allagi-kinitira/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://moudiotis.gr/allagi-kinitira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moudiotis.gr/en/allagi-kinitira/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moudiotis.gr/allagi-kinitira/"/>
   </url>
   <url>
     <loc>https://moudiotis.gr/topothetisi-geranou/</loc>

@@ -5349,6 +5349,15 @@ a.hero-pillar { text-decoration: none; }
     border-radius: 50%; border: 1px dashed rgba(193,109,72,0.25); animation: svcSpin 60s linear infinite;
 }
 
+/* Μονή κάρτα στην τελευταία σειρά: στο κέντρο, όχι κολλημένη αριστερά (18/12/2026, 13 κάρτες) */
+#servicesGrid .service-card:last-child:nth-child(3n+1) { grid-column: 2; }
+@media (max-width: 1024px) {
+    #servicesGrid .service-card:last-child:nth-child(3n+1) { grid-column: auto; }
+    #servicesGrid .service-card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 9px); }
+}
+@media (max-width: 768px) {
+    #servicesGrid .service-card:last-child:nth-child(odd) { width: calc(50% - 5px); }
+}
 @media (max-width: 1024px) {
     #servicesGrid.services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
     #servicesGrid .service-card--featured { grid-column: span 1; }

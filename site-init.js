@@ -167,6 +167,7 @@
     T['nav.dd.metatropi-van-se-trochospito'] = { el: "Βαν σε Αυτοκινούμενο", en: "Van to Motor Caravan" };
     T['nav.dd.oximata-eidikou-skopou'] = { el: "Οχήματα Ειδικού Σκοπού", en: "Special Purpose Vehicles" };
     T['nav.dd.metaskeves-yperkataskeves'] = { el: "Μετασκευές, Υπερκατασκευές", en: "Conversions, Superstructures" };
+    T['nav.dd.allagi-kinitira'] = { el: "Αλλαγή Κινητήρα", en: "Engine Replacement" };
     T['nav.dd.topothetisi-geranou'] = { el: "Τοποθέτηση Γερανού", en: "Crane Installation" };
     T['nav.dd.texniki-symvouleftiki'] = { el: "Βεβαιώσεις Μηχανικού", en: "Engineer Certificates" };
     T['nav.dd.texnikos-asfaleias'] = { el: "Τεχνικός Ασφαλείας", en: "Safety Technician" };

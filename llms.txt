@@ -37,6 +37,7 @@
 - [Έγκριση τύπου κατηγορίας L](https://moudiotis.gr/egkrisi-typou-dikyklon/): μοτοποδήλατα, μοτοσικλέτες, τρίκυκλα, τετράκυκλα (Καν. ΕΕ 168/2013).
 - [Οχήματα ειδικής χρήσης ειδικού σκοπού](https://moudiotis.gr/oximata-eidikou-skopou/): καντίνες, ασθενοφόρα, γερανοφόρα, κινητές μονάδες.
 - [Μετασκευές και υπερκατασκευές](https://moudiotis.gr/metaskeves-yperkataskeves/): τεχνική μελέτη αντοχής και νέα άδεια κυκλοφορίας.
+- [Αλλαγή κινητήρα οχήματος](https://moudiotis.gr/allagi-kinitira/): αντικατάσταση ή διασκευή κινητήρα, όριο 25 %, συναίνεση κατασκευαστή ή μελέτη μηχανικού και νέα άδεια κυκλοφορίας.
 - [Τοποθέτηση γερανού σε όχημα](https://moudiotis.gr/topothetisi-geranou/)
 - [Μετατροπή βαν σε αυτοκινούμενο τροχόσπιτο](https://moudiotis.gr/metatropi-van-se-trochospito/)
 - [Ταξινόμηση τροχόσπιτου](https://moudiotis.gr/trochospita/)
@@ -60,6 +61,7 @@ Moudiotis & Associates Technical Office is a mechanical engineering office with 
 - [Category L type approval](https://moudiotis.gr/en/egkrisi-typou-dikyklon/)
 - [Special purpose vehicles](https://moudiotis.gr/en/oximata-eidikou-skopou/)
 - [Vehicle conversions](https://moudiotis.gr/en/metaskeves-yperkataskeves/)
+- [Vehicle engine replacement](https://moudiotis.gr/en/allagi-kinitira/): the 25 % limit, manufacturer consent or an engineer’s study, new registration certificate.
 - [Crane installation](https://moudiotis.gr/en/topothetisi-geranou/)
 - [Van to motorhome conversion](https://moudiotis.gr/en/metatropi-van-se-trochospito/)
 - [Caravan registration](https://moudiotis.gr/en/trochospita/)
