@@ -171,6 +171,8 @@
     T['nav.dd.topothetisi-geranou'] = { el: "Τοποθέτηση Γερανού", en: "Crane Installation" };
     T['nav.dd.texniki-symvouleftiki'] = { el: "Βεβαιώσεις Μηχανικού", en: "Engineer Certificates" };
     T['nav.dd.texnikos-asfaleias'] = { el: "Τεχνικός Ασφαλείας", en: "Safety Technician" };
+    T['nav.dd.meleti-pyroprostasias'] = { el: "Πυροπροστασία", en: "Fire Protection" };
+    T['nav.dd.pistopoiisi-anypsotikon'] = { el: "Πιστοποίηση Ανυψωτικών", en: "Lifting Equipment" };
 
 
 
