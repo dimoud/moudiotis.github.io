@@ -156,6 +156,9 @@
     T['nav.dd.g2']  = { el: "Μετατροπές και Ειδικά Οχήματα", en: "Conversions and Special Vehicles" };
     T['nav.dd.g3']  = { el: "Τεχνική Υποστήριξη", en: "Technical Support" };
     T['nav.dd.all'] = { el: 'Όλες οι υπηρεσίες', en: 'All services' };
+    T['svcx.title'] = { el: 'Δεν βρίσκετε την περίπτωσή σας;', en: 'Can’t find your case?' };
+    T['svcx.more'] = { el: 'Επικοινωνία', en: 'Contact us' };
+    T['svcx.text'] = { el: 'Περιγράψτε μας την υπόθεση και θα σας πούμε τι χρειάζεται.', en: 'Describe it to us and we will tell you what is needed.' };
     T['svc.more'] = { el: 'Περισσότερα →', en: 'More →' };
     T['nav.dd.deltio-koinopoiisis-tao'] = { el: "Δελτίο Κοινοποίησης και ΤΑΟ", en: "Notification and TAO" };
     T['nav.dd.ethniki-evropaiki-egkrisi-typou'] = { el: "Εθνική και Ευρωπαϊκή Έγκριση", en: "National and EU Approval" };
@@ -773,6 +776,19 @@
                 (svcPage ? (s.moreEl ? '<span class="svc-more" data-i18n="s' + n + '.more">' + s.moreEl + '</span>' : '<span class="svc-more" data-i18n="svc.more">' + T['svc.more'].el + '</span>') : '') +
                 '</' + tag + '>';
         });
+        // Κάρτα μόνο για κινητό/tablet (2 στήλες): συμπληρώνει τη σειρά όταν οι υπηρεσίες είναι μονός αριθμός (22/12/2026)
+        if (C.services.filter(function (x) { return !x.hidden; }).length % 2 === 1) {
+            sHtml +=
+                '<a href="#contact" class="service-card service-card--cta svc-mobile-only">' +
+                '<i class="fa-solid fa-phone service-icon" aria-hidden="true"></i>' +
+                '<div class="service-card-body">' +
+                '<h3 data-i18n="svcx.title">' + T['svcx.title'].el + '</h3>' +
+                '<p class="service-teaser" data-i18n="svcx.text">' + T['svcx.text'].el + '</p>' +
+                '</div>' +
+                '<i class="fa-solid fa-arrow-right service-chev" aria-hidden="true"></i>' +
+                '<span class="svc-more" data-i18n="svcx.more">' + T['svcx.more'].el + '</span>' +
+                '</a>';
+        }
         servicesGrid.innerHTML = sHtml;
 
         // Wire expand panels — collapsed by default on all screen sizes

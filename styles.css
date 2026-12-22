@@ -6675,3 +6675,12 @@ html:not(#z) body .as-i b {
 .hm-anim--tao .es-wrap { max-width: none; margin: 0; padding: 0; }
 @media (max-width: 1100px) { .hm-anim--tao .es-body { grid-template-columns: 1fr; } .hm-anim--tao .es-calc { border-left: 0; border-top: 1px solid rgba(120,162,210,.14); } }
 @media (max-width: 900px) { .hm-anim-grid { grid-template-columns: 1fr; gap: 36px; } }
+
+/* Κάρτα-πρόσκληση μόνο σε 2 στήλες: ζυγός αριθμός καρτών στο κινητό (22/12/2026) */
+@media (min-width: 1025px) {
+    html body #servicesGrid.services-grid > a.service-card.svc-mobile-only { display: none !important; }
+}
+@media (max-width: 1024px) {
+    #servicesGrid .service-card--cta { border-color: rgba(193,109,72,0.65); background: linear-gradient(120deg, rgba(193,109,72,0.12), #fff 60%); }
+    #servicesGrid .service-card--cta .service-icon { background: #c16d48; color: #fff; border-color: #c16d48; }
+}
