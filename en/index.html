@@ -51,7 +51,7 @@
     <link rel="stylesheet" href="../fonts.css?v=20261027a"><!-- σύγχρονα: οι @font-face φτάνουν μαζί με τις προφορτώσεις, χωρίς μετατόπιση όταν αλλάζει γραμματοσειρά -->
     <link rel="stylesheet" href="../fa-subset.css">
     <script>if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('tk-pre');</script>
-    <link rel="stylesheet" href="../styles.css?v=20261222b">
+    <link rel="stylesheet" href="../styles.css?v=20261224a">
     <link rel="stylesheet" href="../expertease-credit.css?v=8">
     <link rel="stylesheet" href="../sxediasi.css?v=20261027c"><!-- πιλοτικό v2.14 -->
     <link rel="stylesheet" href="../trochos-kylisi.css?v=20261027a"><!-- v2.15: τροχός στην πρώτη οθόνη (βιβλιοθήκη #31) -->
@@ -580,6 +580,46 @@
       "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "Aristotle University of Thessaloniki"
+      }
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does it cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the vehicle and on the documents that already exist. The cost has two parts: the State fees and our fee for the dossier. We look at it before anything starts. For trailers, see O1 and O2 Trailer Licence."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What documents are needed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One set for a new vehicle with type approval, another for an imported or converted one. Send us the registration certificate or whatever document you have and we will tell you what is missing. See Type Approval and TAO and Special Purpose Vehicles."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My vehicle has been modified. Does the registration have to change too?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When the main characteristics shown on the registration certificate change, the Road Traffic Code requires a new certificate, once the new data have been verified (Law 5209/2025, Article 93). Whether the change is allowed is judged before it is made. See Conversions and Superstructures."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The vehicle is used, or has no papers. Can it be registered?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often yes, under conditions that differ by vehicle category. We judge it from the vehicle itself and from whatever documents exist. See Imports and Caravans and Caravans."
       }
     }
   ]
@@ -1464,6 +1504,36 @@
     </section>
 
     <!-- ===== NEWS & LEGISLATION (from news.json) ===== -->
+    <!-- Συχνές ερωτήσεις (24/12/2026): τέσσερις, ορατές· το FAQPage βγαίνει από αυτές -->
+    <section class="hm hm-faq" id="syxnes-erotiseis" aria-labelledby="hmFaqH">
+        <div class="hm-in hm-faq-in">
+            <div class="hm-faq-head" data-reveal>
+                <div class="eyebrow hm-eb-c"><span data-i18n="hm.faq.eyebrow">Before we start</span></div>
+                <h2 id="hmFaqH" class="hm-h" data-i18n-html="hm.faq.h">Frequent <em>questions</em></h2>
+                <p class="hm-p hm-p--c" data-i18n="hm.faq.p">Short answers to what people ask us first. What applies to you depends on the vehicle and its documents.</p>
+            </div>
+            <div class="hm-faq-list" data-reveal>
+                <details>
+                    <summary data-i18n="hm.faq.q1">How much does it cost?</summary>
+                    <p data-i18n-html="hm.faq.a1">It depends on the vehicle and on the documents that already exist. The cost has two parts: the State fees and our fee for the dossier. We look at it before anything starts. For trailers, see <a href="/en/adeia-treiler-o1-o2/">O1 and O2 Trailer Licence</a>.</p>
+                </details>
+                <details>
+                    <summary data-i18n="hm.faq.q2">What documents are needed?</summary>
+                    <p data-i18n-html="hm.faq.a2">One set for a new vehicle with type approval, another for an imported or converted one. Send us the registration certificate or whatever document you have and we will tell you what is missing. See <a href="/en/deltio-koinopoiisis-tao/">Type Approval and TAO</a> and <a href="/en/oximata-eidikou-skopou/">Special Purpose Vehicles</a>.</p>
+                </details>
+                <details>
+                    <summary data-i18n="hm.faq.q3">My vehicle has been modified. Does the registration have to change too?</summary>
+                    <p data-i18n-html="hm.faq.a3">When the main characteristics shown on the registration certificate change, the Road Traffic Code requires a new certificate, once the new data have been verified (Law 5209/2025, Article 93). Whether the change is allowed is judged before it is made. See <a href="/en/metaskeves-yperkataskeves/">Conversions and Superstructures</a>.</p>
+                </details>
+                <details>
+                    <summary data-i18n="hm.faq.q4">The vehicle is used, or has no papers. Can it be registered?</summary>
+                    <p data-i18n-html="hm.faq.a4">Often yes, under conditions that differ by vehicle category. We judge it from the vehicle itself and from whatever documents exist. See <a href="/en/memonomeni-egkrisi-oximatos/">Imports and Caravans</a> and <a href="/en/trochospita/">Caravans</a>.</p>
+                </details>
+            </div>
+            <p class="hm-faq-cta" data-reveal><a href="#contact" class="hm-link"><span data-i18n="hm.faq.cta">Ask us about your case</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+        </div>
+    </section>
+
     <section class="news-section" id="newsSection" data-src="/news.json" aria-labelledby="newsHeading" hidden>
         <div class="news-heading-wrap">
             <div class="eyebrow"><span>UPDATES</span></div>
@@ -1734,7 +1804,7 @@
     <script src="../config.js?v=20261222a"></script>
     <script>window.SITE_CONFIG.meta.lang = 'en';</script>   <!-- ΑΜΕΣΩΣ μετά το config.js (ΜΗ-38) -->
     <script src="../consent.js?v=20261027c"></script>
-    <script src="../site-init.js?v=20261222b"></script>
+    <script src="../site-init.js?v=20261224a"></script>
     <script src="../news-carousel.js?v=202610120300" defer></script>
     <script src="../about-profile.js?v=202610120300" defer></script>
     <script src="../partners-carousel.js?v=202610120300" defer></script>
