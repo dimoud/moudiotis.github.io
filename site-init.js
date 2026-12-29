@@ -620,6 +620,12 @@
     var footerFacebook = document.getElementById('footerFacebook');
     if (footerFacebook && C.contact.facebook) footerFacebook.href = C.contact.facebook;
 
+    var footerInstagram = document.getElementById('footerInstagram');
+    if (footerInstagram && C.contact.instagram) footerInstagram.href = C.contact.instagram;
+
+    var contactInstagram = document.getElementById('contactInstagram');
+    if (contactInstagram && C.contact.instagram) contactInstagram.href = C.contact.instagram;
+
     var contactFacebook = document.getElementById('contactFacebook');
     if (contactFacebook && C.contact.facebook) contactFacebook.href = C.contact.facebook;
 
