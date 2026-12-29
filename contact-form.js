@@ -11,7 +11,7 @@
  *     γλώσσα της στιγμής (όχι της φόρτωσης), συμβάν GA4 generate_lead.
  * ────────────────────────────────────────────────────────────────────────── */
 (function () {
-  var GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxpD3PhzvRtnWmzRVj9YwVJrbr8KOoUtCXxlEh3B1tcuvTuWSf2iCCBKOVDEuvXPlnXzA/exec';
+  var GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxcucvxsZ7Hc1hEc_LSPEJg8f4C5o3irt9mqTQBvL1jroGUJ95-yTWAN-ppAVZkIeHP/exec';
   var TIMEOUT_MS = 60000;   // το Apps Script στέλνει δύο email (γραφείο + αντίγραφο)· στην πρώτη κλήση μπορεί να θέλει 15–30″
 
   var MSG = {
